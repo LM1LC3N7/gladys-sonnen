@@ -139,3 +139,5 @@ Gladys compte chaque hausse d'un index en entier. Pour ne jamais compter une
 Rien ne sort de votre réseau : l'intégration ne parle qu'à la batterie, en
 HTTP local, et ne suit aucune redirection. Le jeton circule en clair sur votre
 réseau local, comme pour l'application de la batterie.
+
+sonnen, sonnenBatterie et le logo sonnen sont des marques de sonnen GmbH. Cette intégration est non officielle, sans lien avec sonnen GmbH ni approuvée par sonnen GmbH.

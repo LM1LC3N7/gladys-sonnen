@@ -62,3 +62,5 @@ and [gladys-p1-monitor](https://github.com/LM1LC3N7/gladys-p1-monitor); the
 fingerprint of a refused secret kept in `/data` (`src/store.js`) from
 [gladys-air-q](https://github.com/LM1LC3N7/gladys-air-q). Same project,
 Apache-2.0.
+
+sonnen, sonnenBatterie and the sonnen logo are trademarks of sonnen GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by sonnen GmbH.

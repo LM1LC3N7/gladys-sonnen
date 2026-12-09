@@ -130,3 +130,5 @@ ever counted, the solar production index goes through a guard:
 Nothing leaves your network: the integration only talks to the battery, over
 local HTTP, and follows no redirect. The token travels in clear on your local
 network, as for the app of the battery.
+
+sonnen, sonnenBatterie and the sonnen logo are trademarks of sonnen GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by sonnen GmbH.

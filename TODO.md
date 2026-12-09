@@ -147,6 +147,7 @@
 - **No custom User-Agent**, no imitation: Node's own fetch, the requests of
   the library. No Bluetooth. No network discovery (the battery is typed).
 - **Gladys version**: `>=5.2.0`, like the other energy integrations.
+- Logo (2026-12-09): permitted. Official logo from the header of https://www.sonnen.de (inline SVG, unchanged, drawn in the current text colour, black); the imprint (/impressum) and the terms (/agb) have no logo rule. Owner sonnen GmbH read in the imprint.
 
 ## Ideas
 

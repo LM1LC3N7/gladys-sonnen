@@ -45,3 +45,5 @@ decisions and what is left to check on a real battery.
 ## License
 
 Apache-2.0, see [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+sonnen, sonnenBatterie and the sonnen logo are trademarks of sonnen GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by sonnen GmbH.
